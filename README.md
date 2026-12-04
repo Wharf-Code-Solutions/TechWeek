@@ -6,6 +6,20 @@ Plataforma web turística y gamificada del **Centro Histórico de Veracruz**. El
 
 ---
 
+# Capturas
+
+<p align="center">
+  <img src="docs/img/demo.gif" alt="Demo: armar una ruta en JARANA" width="300">
+</p>
+
+<p align="center">
+  <img src="docs/img/preferencias.png" alt="Pantalla para armar la ruta" width="300">
+  &nbsp;&nbsp;
+  <img src="docs/img/ruta.png" alt="Mapa con la ruta por el Centro Histórico" width="300">
+</p>
+
+---
+
 # Problema
 A pesar de contar con atractivos históricos, culturales y turísticos de primer nivel, el Centro Histórico de Veracruz no logra retener a los visitantes ni integrarlos plenamente en la vida comercial y cultural local. Los recorridos suelen ser breves y carecen de conexión con la oferta comercial, por lo que el gasto por visitante es bajo y el flujo turístico no se traduce en un consumo significativo para los negocios de la zona.
 
